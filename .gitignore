@@ -1,0 +1,26 @@
+# Credenciais
+/config/database.php
+.env
+.env.*
+
+# Backups
+/backup.sql
+/caminhos_sus_exportacao.sql
+
+# Arquivos SQL intermediários
+/banco/dados_demo.sql
+/banco/pacientes_demo.sql
+/banco/solicitacoes_demo.sql
+/banco/caminhos_sus_demo.sql
+
+# Arquivos temporários
+*.log
+*.tmp
+*.bak
+
+# Configurações locais
+.vscode/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
