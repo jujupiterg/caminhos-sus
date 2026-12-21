@@ -215,9 +215,13 @@ Durante o desenvolvimento do Caminhos SUS, foram utilizadas ferramentas de intel
 **Ferramentas utilizadas:**
 
 - **Microsoft Copilot:** apoio à organização do projeto, documentação, orientações técnicas e preparação das entregas.
+<<<<<<< HEAD
 - **Claude:** apoio ao aperfeiçoamento de css
 - **ChatGPT:** estruturação de demandas
 - **Gemini:** apoio quanto à hospedagem
+=======
+- **[Adicionar outras ferramentas de IA utilizadas e suas finalidades.]**
+>>>>>>> ecc55f6 (style: atualiza estilo.css)
 
 As ferramentas de inteligência artificial foram utilizadas como recursos auxiliares ao desenvolvimento.
 
@@ -501,7 +505,11 @@ https://github.com/jujupiterg/caminhos-sus
 
 **Acesso à plataforma:**
 
+<<<<<<< HEAD
 [em andamento]
+=======
+[Adicionar link após publicação na HostGator]
+>>>>>>> ecc55f6 (style: atualiza estilo.css)
 
 ---
 
@@ -515,4 +523,8 @@ O projeto busca contribuir para uma experiência mais organizada, transparente e
 
 ### 🩺 Caminhos SUS
 
+<<<<<<< HEAD
 **Tecnologia para conectar informação, cuidado e transparência.**
+=======
+**Tecnologia para conectar informação, cuidado e transparência.**
+>>>>>>> ecc55f6 (style: atualiza estilo.css)
