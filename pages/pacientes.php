@@ -45,7 +45,7 @@ $pacientes = $pdo->query($sql)->fetchAll(PDO::FETCH_ASSOC);
 
     <title>Pacientes cadastrados | Caminhos SUS</title>
 
-    <link rel="stylesheet" href="../css/style.css">
+  <?php require __DIR__ . '/../includes/estilo.php'; ?>
 </head>
 
 <body>

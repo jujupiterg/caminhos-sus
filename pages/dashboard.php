@@ -337,7 +337,7 @@ foreach ($mensagens as $chave => $texto) {
 
     <title>Caminhos SUS | Painel administrativo</title>
 
-    <link rel="stylesheet" href="../css/style.css">
+<?php require __DIR__ . '/../includes/estilo.php'; ?>
 </head>
 
 <body>

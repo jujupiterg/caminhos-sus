@@ -202,7 +202,7 @@ if (isset($_SESSION['paciente_id'])) {
 
     <title>Portal do paciente | Caminhos SUS</title>
 
-    <link rel="stylesheet" href="../css/style.css">
+ <?php require __DIR__ . '/../includes/estilo.php'; ?>
 </head>
 
 <body>

@@ -141,7 +141,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     <title>Caminhos SUS | Nova Solicitação</title>
 
-    <link rel="stylesheet" href="../css/style.css">
+<?php require __DIR__ . '/../includes/estilo.php'; ?>
 </head>
 
 <body>
